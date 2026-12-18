@@ -1,0 +1,37 @@
+<!-- Sejuk logo for LIGHT backgrounds (black-to-violet). Figma j4AI31IA3jDtjzMbRX8bvg node 363:1668, frame 363:1667 (named "Splash — Dark" in Figma but is the light variant). -->
+<svg width="114" height="76" viewBox="0 0 114 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Vector-light" filter="url(#filter0_d_0_4-light)">
+<path d="M80.6146 16.8295C80.026 17.7486 79.7317 18.2081 79.6173 18.7017C79.5161 19.1381 79.5165 19.5916 79.6183 20.0278C79.7334 20.5212 80.0284 20.9804 80.6182 21.8987L87.75 33.0006C88.5618 34.2644 88.9677 34.8963 89.4838 35.1116C89.9346 35.2997 90.4435 35.2973 90.8924 35.1051C91.4065 34.885 91.8064 34.2494 92.6062 32.9781L106.986 10.1224C109.065 6.81774 110.104 5.1654 109.992 3.80223C109.894 2.61396 109.282 1.52524 108.315 0.814896C107.205 0 105.237 0 101.303 0H94.5482C93.3955 0 92.8192 0 92.2986 0.160365C91.8378 0.302308 91.4107 0.534829 91.0428 0.843995C90.6273 1.19329 90.3188 1.675 89.7019 2.63842L80.6146 16.8295Z" fill="url(#paint0_radial_0_4-light)"/>
+<path d="M36.3494 62.9734C35.343 64.6176 34.8398 65.4397 34.9016 66.1166C34.9555 66.7068 35.2625 67.2458 35.7448 67.5971C36.2979 68 37.2693 68 39.212 68H55.2979C55.7635 68 55.9963 68 56.2078 67.9367C56.395 67.8807 56.5693 67.7889 56.7208 67.6664C56.8919 67.5281 57.0218 67.3369 57.2816 66.9546L62.8456 58.7681C63.4964 57.8105 63.8218 57.3317 63.9474 56.8137C64.0584 56.3561 64.0574 55.8788 63.9444 55.4217C63.8166 54.9043 63.4891 54.4269 62.8342 53.472L56.0965 43.6491C54.704 41.6191 54.0078 40.6041 53.1471 40.2696C52.3951 39.9773 51.5555 39.9988 50.8197 40.3292C49.9777 40.7073 49.3354 41.7566 48.051 43.8551L36.3494 62.9734Z" fill="url(#paint1_radial_0_4-light)"/>
+<path d="M79.5442 66.094C80.0107 66.7908 80.244 67.1391 80.5529 67.3914C80.8264 67.6147 81.1418 67.7823 81.481 67.8845C81.8641 68 82.2865 68 83.1312 68H97.0222C99.3218 68 100.472 68 101.11 67.525C101.666 67.1111 102.012 66.4779 102.058 65.7909C102.111 65.0024 101.482 64.05 100.224 62.1454L77.5718 27.8501C76.4381 26.1337 75.8712 25.2754 75.0971 24.7474C74.4139 24.2813 73.6198 23.9993 72.793 23.9289C71.8562 23.8493 70.8671 24.1548 68.8888 24.7659L62.0795 26.8692C59.6052 27.6335 58.3681 28.0156 57.6993 28.782C57.1135 29.4533 56.8031 30.3174 56.8293 31.2039C56.8591 32.216 57.5749 33.285 59.0065 35.423L79.5442 66.094Z" fill="url(#paint2_radial_0_4-light)"/>
+<path d="M6.46119 60.4384C4.78877 62.8407 3.95256 64.0419 4.00208 65.0405C4.0452 65.9102 4.47361 66.7169 5.17303 67.2454C5.97611 67.8522 7.45025 67.8522 10.3985 67.8522H23.5754C24.1391 67.8522 24.421 67.8522 24.6766 67.775C24.9029 67.7068 25.1133 67.5948 25.2957 67.4457C25.5018 67.2773 25.6572 67.0446 25.9682 66.5794L44.0629 39.5039C46.2411 36.2447 47.3302 34.6151 47.2053 33.3612C47.0967 32.2714 46.4856 31.2922 45.5493 30.7081C44.4722 30.0361 42.5118 30.2698 38.5911 30.7372L29.5281 31.8176C28.2669 31.9679 27.6362 32.0431 27.0673 32.2642C26.5631 32.4601 26.0962 32.7394 25.6866 33.0901C25.2243 33.4858 24.864 34.0034 24.1434 35.0386L6.46119 60.4384Z" fill="url(#paint3_radial_0_4-light)"/>
+</g>
+<defs>
+<filter id="filter0_d_0_4-light" x="1.60171e-10" y="0" width="114" height="76" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_0_4-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.179498 67.3348) rotate(-28.4115) scale(108.942 108.942)">
+<stop stop-color="#000000"/>
+<stop offset="1" stop-color="#5826E6"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_4-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.179498 67.3348) rotate(-28.4115) scale(108.942 108.942)">
+<stop stop-color="#000000"/>
+<stop offset="1" stop-color="#5826E6"/>
+</radialGradient>
+<radialGradient id="paint2_radial_0_4-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.179498 67.3348) rotate(-28.4115) scale(108.942 108.942)">
+<stop stop-color="#000000"/>
+<stop offset="1" stop-color="#5826E6"/>
+</radialGradient>
+<radialGradient id="paint3_radial_0_4-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.179498 67.3348) rotate(-28.4115) scale(108.942 108.942)">
+<stop stop-color="#000000"/>
+<stop offset="1" stop-color="#5826E6"/>
+</radialGradient>
+</defs>
+</svg>
